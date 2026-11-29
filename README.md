@@ -36,7 +36,7 @@ Standard Large Language Models (LLMs) are constrained by static training cutoffs
 
 ```
 
-## How the Agno Orchestration Loop Works:
+## 3. How the Agno Orchestration Loop Works:
 
 **1. Schema Injection:** When agent.print_response(...) runs, Agno translates YFinanceTools and DuckDuckGoTools into structured JSON tool definitions and sends them with the user prompt to Groq.
 
@@ -48,7 +48,7 @@ Standard Large Language Models (LLMs) are constrained by static training cutoffs
 
 
 
-## Tech Stack & Engineering Choices
+## 4. Tech Stack & Engineering Choices
 
 | **Component** | **Technology** | **Role in Architecture** |
 |---|---|---|
@@ -60,7 +60,7 @@ Standard Large Language Models (LLMs) are constrained by static training cutoffs
 
 
 
-## Evolution of the Agent (Iterative Design)
+## 5. Evolution of the Agent (Iterative Design)
 
 This codebase reflects a three-stage progression in building reliable tool-using agents:
 
@@ -71,7 +71,7 @@ This codebase reflects a three-stage progression in building reliable tool-using
 3. **Stage 3 — Autonomous Multi-Tool Routing (`tools=[YFinanceTools(), DuckDuckGoTools()]`):** Combined both tools into a single agent, allowing the LLM to autonomously switch tools based on prompt intent without manual `if/else` routing logic.
 
 
-## Project structure
+## 6. Project structure
 
 ```text
 Agentic_AI_with_Agno/
@@ -83,7 +83,7 @@ Agentic_AI_with_Agno/
 └── README.md          # Project documentation
 ```
 
-## Setup & Installation
+## 7. Setup & Installation
 
 ### Prerequisites
 
@@ -96,22 +96,22 @@ Agentic_AI_with_Agno/
 
 Step 1: Clone the Repository
 
-´git clone https://github.com/pushpaneupane710/Agentic_AI_with_Agno.git´
+`git clone https://github.com/pushpaneupane710/Agentic_AI_with_Agno.git`
 
-´cd Agentic_AI_with_Agno´
+`cd Agentic_AI_with_Agno`
 
 Step 2: Install Dependencies
 
-´uv sync´
+`uv sync`
 
 Step 3: Configure Environment Variables
 Create a .env file in the root directory and add your API key:
 
-GROQ_API_KEY="your_groq_api_key_here"
+`GROQ_API_KEY="your_groq_api_key_here" `
 
 Step 4: Run the Agent
 
-uv run main.py
+`uv run main.py`
 
 
 
