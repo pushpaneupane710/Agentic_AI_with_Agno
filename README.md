@@ -73,6 +73,7 @@ This codebase reflects a three-stage progression in building reliable tool-using
 
 ## Project structure
 
+```text
 Agentic_AI_with_Agno/
 ├── main.py            # Core Agno agent definition and multi-tool setup
 ├── pyproject.toml     # Project metadata and dependencies managed by uv
@@ -80,7 +81,7 @@ Agentic_AI_with_Agno/
 ├── .env               # Local API credentials (excluded from Git)
 ├── .gitignore         # Prevents .env and .venv from being committed
 └── README.md          # Project documentation
-
+```
 
 ## Setup & Installation
 
