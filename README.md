@@ -14,7 +14,7 @@ Standard Large Language Models (LLMs) are constrained by static training cutoffs
 
 ## 2. System Architecture ("Brain + Hands")
 
-```text
+
 ┌───────────────────┐
 │    User Prompt    │
 └─────────┬─────────┘
