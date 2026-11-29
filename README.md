@@ -14,7 +14,7 @@ Standard Large Language Models (LLMs) are constrained by static training cutoffs
 
 ## 2. System Architecture ("Brain + Hands")
 
-
+```text
 ┌───────────────────┐
 │    User Prompt    │
 └─────────┬─────────┘
@@ -33,6 +33,8 @@ Standard Large Language Models (LLMs) are constrained by static training cutoffs
 │   Groq Inference Engine   │      │  • YFinanceTools (AAPL)   │
 │  (openai/gpt-oss-120b)    │      │  • DuckDuckGoTools (Web)  │
 └───────────────────────────┘      └───────────────────────────┘
+
+```
 
 ## How the Agno Orchestration Loop Works:
 
